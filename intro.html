@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading...</title>
+    <style>
+        /* Your animation styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: black;
+            color: white;
+            overflow: hidden;
+        }
+
+        .intro-animation {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            gap: 20px;
+            font-size: 3rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        #learn, #secure, #lead {
+            opacity: 0;
+            transform: translateY(50px);
+            animation: fade-in 1.5s ease forwards;
+        }
+
+        #secure { animation-delay: 1s; }
+        #lead { animation-delay: 2s; }
+
+        @keyframes fade-in {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="intro-animation">
+        <span id="learn">Learn</span>
+        <span id="secure">Secure</span>
+        <span id="lead">Lead</span>
+    </div>
+
+    <script>
+        // Redirect to index.html after animation
+        setTimeout(() => {
+            window.location.href = 'index.html';
+        }, 4000); // Matches total animation duration
+    </script>
+</body>
+</html>

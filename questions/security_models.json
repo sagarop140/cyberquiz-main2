@@ -1,0 +1,1082 @@
+[
+    {
+        "question": "Which security model emphasizes least privilege to restrict user access?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Clark-Wilson Model",
+            "Access Control Model"
+        ],
+        "correctAnswer": [0, 3],
+        "explanation": "The Bell-LaPadula Model and Access Control Model emphasize restricting user access to ensure least privilege is enforced.",
+        "weight": 4
+    },
+    {
+        "question": "What does the Biba Integrity Model focus on?",
+        "options": [
+            "Preventing unauthorized access",
+            "Maintaining data integrity",
+            "Ensuring data confidentiality",
+            "Enhancing system performance"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Biba Integrity Model is designed to maintain data integrity by preventing unauthorized modifications.",
+        "weight": 3
+    },
+    {
+        "question": "Which technique is commonly used in ethical hacking?",
+        "options": [
+            "SQL injection",
+            "Phishing",
+            "Code debugging",
+            "Cross-site scripting"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "SQL injection, phishing, and cross-site scripting are techniques often used in ethical hacking to test vulnerabilities.",
+        "weight": 5
+    },
+    {
+        "question": "What is the primary goal of the Clark-Wilson Model?",
+        "options": [
+            "Enhancing system performance",
+            "Maintaining integrity through controlled access",
+            "Strengthening data encryption",
+            "Preventing brute-force attacks"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Clark-Wilson Model ensures data integrity through controlled access and transaction validation.",
+        "weight": 2
+    },
+    {
+        "question": "Which security model uses mandatory access control (MAC)?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Clark-Wilson Model",
+            "Discretionary Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model utilizes mandatory access control (MAC) to enforce confidentiality.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of reconnaissance in ethical hacking?",
+        "options": [
+            "Gathering information about a target system",
+            "Exploiting system vulnerabilities",
+            "Encrypting sensitive data",
+            "Preventing phishing attacks"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Reconnaissance involves gathering information about a target system to identify potential vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "Which principle is emphasized by the least privilege security model?",
+        "options": [
+            "Maximum user permissions",
+            "Restricted access based on necessity",
+            "Open data sharing",
+            "User anonymity"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The least privilege model restricts user access to only what is necessary for their role.",
+        "weight": 5
+    },
+    {
+        "question": "Which security model is designed to prevent information flow from higher to lower security levels?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Clark-Wilson Model",
+            "Biba Integrity Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model prevents the flow of information from higher to lower security levels, ensuring confidentiality.",
+        "weight": 4
+    },
+    {
+        "question": "What does 'payload' mean in ethical hacking?",
+        "options": [
+            "Malicious code designed to execute specific actions",
+            "Encrypted files for data security",
+            "Network traffic analysis",
+            "Application debugging process"
+        ],
+        "correctAnswer": [0],
+        "explanation": "In ethical hacking, a payload refers to malicious code that executes specific actions or exploits vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "What is the focus of the discretionary access control (DAC) model?",
+        "options": [
+            "User-based permissions",
+            "System-defined permissions",
+            "Mandatory data encryption",
+            "Cross-user collaboration"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The DAC model focuses on user-based permissions, allowing owners to determine access levels.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model focuses on preventing unauthorized modification of data?",
+        "options": [
+            "Biba Integrity Model",
+            "Bell-LaPadula Model",
+            "Discretionary Access Control Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Biba Integrity Model is designed to prevent unauthorized modifications to data, ensuring its integrity.",
+        "weight": 4
+    },
+    {
+        "question": "What does 'ethical hacking' aim to achieve?",
+        "options": [
+            "Strengthening cybersecurity",
+            "Identifying vulnerabilities",
+            "Exploiting systems for personal gain",
+            "Enhancing system performance"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Ethical hacking aims to strengthen cybersecurity and identify vulnerabilities in systems, following authorized procedures.",
+        "weight": 5
+    },
+    {
+        "question": "Which security model allows access based on user roles?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Biba Integrity Model",
+            "Access Control List Model"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Role-Based Access Control (RBAC) Model provides access based on user roles and responsibilities.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of penetration testing?",
+        "options": [
+            "Identifying system vulnerabilities",
+            "Creating encrypted backups",
+            "Improving internet speed",
+            "Strengthening user interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Penetration testing is used to identify vulnerabilities in systems to protect against potential cyberattacks.",
+        "weight": 2
+    },
+    {
+        "question": "Which of the following are benefits of implementing the Clark-Wilson Model?",
+        "options": [
+            "Enforcing integrity policies",
+            "Restricting data modification",
+            "Increasing encryption complexity",
+            "Optimizing system performance"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "The Clark-Wilson Model enforces integrity policies and restricts unauthorized data modifications, protecting system reliability.",
+        "weight": 4
+    },
+    {
+        "question": "What is the primary goal of mandatory access control (MAC)?",
+        "options": [
+            "Limiting user access based on clearance levels",
+            "Allowing owners to define access permissions",
+            "Preventing unauthorized system reboot",
+            "Optimizing software compatibility"
+        ],
+        "correctAnswer": [0],
+        "explanation": "MAC limits user access based on clearance levels defined by the system, ensuring strong security measures.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model is best suited for protecting sensitive data in financial systems?",
+        "options": [
+            "Clark-Wilson Model",
+            "Bell-LaPadula Model",
+            "Discretionary Access Control Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Clark-Wilson Model is ideal for protecting sensitive data in financial systems due to its focus on integrity and controlled transactions.",
+        "weight": 5
+    },
+    {
+        "question": "What is 'reconnaissance' in the context of ethical hacking?",
+        "options": [
+            "Gathering information to identify vulnerabilities",
+            "Exploiting known vulnerabilities",
+            "Encrypting sensitive data",
+            "Creating secure backups"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Reconnaissance involves gathering information about a system to identify potential weaknesses and vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model focuses on data confidentiality?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Role-Based Access Control Model",
+            "Clark-Wilson Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model is focused on maintaining data confidentiality by enforcing access restrictions.",
+        "weight": 4
+    },
+    {
+        "question": "What does 'payload' in ethical hacking refer to?",
+        "options": [
+            "Code used to execute malicious actions",
+            "Encrypted communications",
+            "Network performance analyzer",
+            "System vulnerability scanner"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Payload refers to malicious code used in ethical hacking to execute specific actions or exploit vulnerabilities.",
+        "weight": 5
+    },
+    {
+        "question": "Which security model is primarily designed to prevent unauthorized information flow?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model is designed to prevent unauthorized information flow to protect data confidentiality.",
+        "weight": 4
+    },
+    {
+        "question": "What is a key principle of ethical hacking?",
+        "options": [
+            "Gaining unauthorized access",
+            "Exploiting vulnerabilities maliciously",
+            "Identifying and fixing system flaws",
+            "Enhancing user anonymity"
+        ],
+        "correctAnswer": [2],
+        "explanation": "Ethical hacking focuses on identifying and fixing system flaws to improve cybersecurity measures.",
+        "weight": 3
+    },
+    {
+        "question": "What does the Biba Integrity Model prevent?",
+        "options": [
+            "Untrusted subjects from modifying data",
+            "Unauthorized information sharing",
+            "High-level access for low-clearance users",
+            "Unlimited user permissions"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "The Biba Integrity Model prevents untrusted subjects and low-clearance users from modifying data to ensure integrity.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are common methods used during reconnaissance in ethical hacking?",
+        "options": [
+            "Scanning open ports",
+            "Gathering public data",
+            "Encrypting sensitive information",
+            "Launching phishing attacks"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Reconnaissance often includes scanning open ports, gathering public data, and launching phishing attacks to gather information about the target.",
+        "weight": 4
+    },
+    {
+        "question": "Which security model relies on security classifications for access?",
+        "options": [
+            "Clark-Wilson Model",
+            "Bell-LaPadula Model",
+            "Discretionary Access Control Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Bell-LaPadula Model relies on security classifications to determine access levels for users and systems.",
+        "weight": 2
+    },
+    {
+        "question": "What is the primary goal of the Clark-Wilson Model?",
+        "options": [
+            "Data confidentiality",
+            "Data integrity",
+            "System availability",
+            "Unrestricted access"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Clark-Wilson Model focuses on data integrity by enforcing controlled access and well-formed transactions.",
+        "weight": 5
+    },
+    {
+        "question": "Which techniques are commonly employed in ethical hacking?",
+        "options": [
+            "Cross-site scripting (XSS)",
+            "Denial-of-service (DoS) attacks",
+            "Password brute-forcing",
+            "System performance optimization"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Ethical hackers use techniques like cross-site scripting, denial-of-service attacks, and password brute-forcing to identify vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "Which security model enforces 'no read up' and 'no write down' rules?",
+        "options": [
+            "Clark-Wilson Model",
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Bell-LaPadula Model enforces the 'no read up' and 'no write down' rules to protect data confidentiality.",
+        "weight": 3
+    },
+    {
+        "question": "What does the concept of 'least privilege' ensure?",
+        "options": [
+            "Users only have access to necessary resources",
+            "Unrestricted user permissions",
+            "Open access across systems",
+            "Higher privileges for trusted users"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The principle of 'least privilege' ensures users have only the access necessary to perform their tasks, reducing security risks.",
+        "weight": 4
+    },
+    {
+        "question": "What is 'footprinting' in ethical hacking?",
+        "options": [
+            "Collecting information about a target system",
+            "Performing a phishing attack",
+            "Encrypting sensitive data",
+            "Executing payloads"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting is the process of collecting information about a target system to identify potential vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model is designed to enforce data integrity?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Discretionary Access Control Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Biba Integrity Model focuses on enforcing data integrity by preventing unauthorized modifications.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of ethical hacking?",
+        "options": [
+            "Finding and fixing vulnerabilities",
+            "Exploiting systems for malicious gains",
+            "Strengthening cybersecurity defenses",
+            "Improving user experience"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Ethical hacking is carried out to find and fix vulnerabilities and strengthen cybersecurity defenses.",
+        "weight": 5
+    },
+    {
+        "question": "Which security model uses roles to define access permissions?",
+        "options": [
+            "Role-Based Access Control Model",
+            "Bell-LaPadula Model",
+            "Biba Integrity Model",
+            "Mandatory Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Role-Based Access Control (RBAC) Model defines access permissions based on roles assigned to users.",
+        "weight": 3
+    },
+    {
+        "question": "What is reconnaissance in ethical hacking?",
+        "options": [
+            "Exploring system vulnerabilities",
+            "Gathering information about the target",
+            "Installing antivirus software",
+            "Encrypting sensitive data"
+        ],
+        "correctAnswer": [1],
+        "explanation": "Reconnaissance involves gathering information about the target to identify system vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "Which principle is central to the least privilege security model?",
+        "options": [
+            "Allowing maximum access",
+            "Restricting access based on necessity",
+            "Providing unrestricted permissions",
+            "Sharing resources openly"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The principle of least privilege restricts access based on necessity, reducing the potential attack surface.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of the Clark-Wilson Model?",
+        "options": [
+            "Ensuring system availability",
+            "Maintaining data integrity through controlled access",
+            "Improving encryption methods",
+            "Simplifying user authentication"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Clark-Wilson Model is designed to maintain data integrity through controlled access and validated transactions.",
+        "weight": 5
+    },
+    {
+        "question": "What is the primary focus of the Bell-LaPadula Model?",
+        "options": [
+            "Data integrity",
+            "Data confidentiality",
+            "Data availability",
+            "Open user access"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Bell-LaPadula Model focuses on maintaining data confidentiality by enforcing strict access controls.",
+        "weight": 3
+    },
+    {
+        "question": "Which methods are commonly used for ethical hacking?",
+        "options": [
+            "Phishing attacks",
+            "Denial-of-service (DoS) attacks",
+            "Keylogging",
+            "System optimization"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Ethical hacking often involves methods like phishing attacks, denial-of-service attacks, and keylogging to identify vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "Which security model enforces 'no read up' and 'no write down' policies?",
+        "options": [
+            "Clark-Wilson Model",
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Bell-LaPadula Model enforces 'no read up' and 'no write down' policies to protect data confidentiality.",
+        "weight": 3
+    },
+    {
+        "question": "What is 'footprinting' in ethical hacking?",
+        "options": [
+            "Collecting information about the target system",
+            "Performing a phishing attack",
+            "Installing security patches",
+            "Analyzing encrypted data"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting is the process of collecting information about the target system to identify potential vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "Which security model focuses on maintaining data integrity?",
+        "options": [
+            "Biba Integrity Model",
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Biba Integrity Model ensures data integrity by preventing unauthorized modifications to data.",
+        "weight": 4
+    },
+    {
+        "question": "What is the primary goal of ethical hacking?",
+        "options": [
+            "Identifying vulnerabilities",
+            "Strengthening cybersecurity",
+            "Gaining unauthorized access",
+            "Improving internet speed"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Ethical hacking aims to identify vulnerabilities and strengthen cybersecurity measures within systems.",
+        "weight": 5
+    },
+    {
+        "question": "Which security model uses user roles for access control?",
+        "options": [
+            "Role-Based Access Control Model",
+            "Bell-LaPadula Model",
+            "Mandatory Access Control Model",
+            "Clark-Wilson Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Role-Based Access Control (RBAC) Model assigns access permissions based on user roles and responsibilities.",
+        "weight": 3
+    },
+    {
+        "question": "What does reconnaissance in ethical hacking involve?",
+        "options": [
+            "Collecting information about a target system",
+            "Installing malicious software",
+            "Encrypting sensitive data",
+            "Preventing brute-force attacks"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Reconnaissance involves gathering information about a target system to identify its vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "Which principle is emphasized in the least privilege security model?",
+        "options": [
+            "Maximum user permissions",
+            "Restricted access to necessary resources",
+            "Open file sharing",
+            "Unrestricted system access"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The least privilege model restricts user access to only the necessary resources required for their role.",
+        "weight": 4
+    },
+    {
+        "question": "Which security model prevents unauthorized information flow between levels?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Clark-Wilson Model",
+            "Biba Integrity Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model prevents unauthorized information flow between levels to protect confidentiality.",
+        "weight": 5
+    },
+    {
+        "question": "Which techniques are commonly used in ethical hacking?",
+        "options": [
+            "SQL injection",
+            "Phishing",
+            "Cross-site scripting",
+            "System optimization"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Ethical hackers often use techniques like SQL injection, phishing, and cross-site scripting to identify system vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "What does the Biba Integrity Model focus on?",
+        "options": [
+            "Data confidentiality",
+            "System availability",
+            "Data integrity",
+            "Open user access"
+        ],
+        "correctAnswer": [2],
+        "explanation": "The Biba Integrity Model focuses on maintaining data integrity by enforcing strict access controls.",
+        "weight": 4
+    },
+    {
+        "question": "What is 'footprinting' in ethical hacking?",
+        "options": [
+            "Collecting information about a target system",
+            "Performing phishing attacks",
+            "Encrypting sensitive data",
+            "Installing system patches"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting involves collecting detailed information about a target system to identify vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of penetration testing?",
+        "options": [
+            "Finding vulnerabilities in systems",
+            "Encrypting sensitive data",
+            "Improving internet speed",
+            "Simplifying user interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Penetration testing is conducted to find vulnerabilities in systems before attackers can exploit them.",
+        "weight": 2
+    },
+    {
+        "question": "What is the primary focus of the Bell-LaPadula Model?",
+        "options": [
+            "Data confidentiality",
+            "Data integrity",
+            "System availability",
+            "User accessibility"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model focuses on ensuring data confidentiality by restricting unauthorized access and preventing information flow to lower levels.",
+        "weight": 3
+    },
+    {
+        "question": "Which technique is commonly used in penetration testing?",
+        "options": [
+            "Port scanning",
+            "Keylogging",
+            "Code debugging",
+            "Social engineering"
+        ],
+        "correctAnswer": [0, 3],
+        "explanation": "Penetration testing often includes port scanning to identify open ports and social engineering to exploit human vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "What does the Biba Integrity Model aim to prevent?",
+        "options": [
+            "Data breaches",
+            "Unauthorized data modification",
+            "High-level access for low-clearance users",
+            "Malicious software attacks"
+        ],
+        "correctAnswer": [1, 2],
+        "explanation": "The Biba Integrity Model aims to prevent unauthorized data modification and access by users with insufficient clearance levels.",
+        "weight": 5
+    },
+    {
+        "question": "What is 'reconnaissance' in ethical hacking?",
+        "options": [
+            "Collecting public and private information about the target",
+            "Executing payloads on the target system",
+            "Launching a denial-of-service attack",
+            "Encrypting sensitive data"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Reconnaissance is the initial phase in ethical hacking where information about the target is gathered for further analysis.",
+        "weight": 2
+    },
+    {
+        "question": "Which principle does the least privilege model emphasize?",
+        "options": [
+            "Restricting access to only essential resources",
+            "Allowing maximum user permissions",
+            "Sharing system-wide privileges",
+            "Securing open data communication"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The least privilege model ensures users have access only to the resources necessary for their job roles, reducing security risks.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model is suitable for enforcing data integrity in critical systems?",
+        "options": [
+            "Biba Integrity Model",
+            "Clark-Wilson Model",
+            "Discretionary Access Control Model",
+            "Mandatory Access Control Model"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "The Biba Integrity Model and Clark-Wilson Model are both suitable for maintaining data integrity in critical systems.",
+        "weight": 5
+    },
+    {
+        "question": "What is the role of payloads in ethical hacking?",
+        "options": [
+            "Executing malicious actions",
+            "Performing security patches",
+            "Analyzing network traffic",
+            "Improving user interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "In ethical hacking, a payload is used to execute specific malicious actions as part of an exploit.",
+        "weight": 4
+    },
+    {
+        "question": "Which methods are effective during the reconnaissance phase of ethical hacking?",
+        "options": [
+            "Gathering public domain information",
+            "Scanning for open ports",
+            "Testing system performance",
+            "Exploiting known vulnerabilities"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "During the reconnaissance phase, ethical hackers gather public information and scan for open ports to understand the target system.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model enforces mandatory access control (MAC)?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model",
+            "Clark-Wilson Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model enforces mandatory access control (MAC) to manage data access based on strict security rules.",
+        "weight": 2
+    },
+    {
+        "question": "What is 'footprinting' in the context of cybersecurity?",
+        "options": [
+            "Gathering information about a target system",
+            "Launching denial-of-service attacks",
+            "Conducting user training sessions",
+            "Configuring firewalls"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting involves gathering detailed information about a target system to identify potential vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "What is the primary focus of the Clark-Wilson Model in cybersecurity?",
+        "options": [
+            "Data confidentiality",
+            "Data availability",
+            "Data integrity",
+            "Open access control"
+        ],
+        "correctAnswer": [2],
+        "explanation": "The Clark-Wilson Model focuses on maintaining data integrity by enforcing controlled access and transaction validation.",
+        "weight": 5
+    },
+    {
+        "question": "Which techniques are commonly employed in ethical hacking?",
+        "options": [
+            "Denial-of-service attacks",
+            "SQL injection",
+            "Cross-site scripting",
+            "System optimization"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Techniques like denial-of-service attacks, SQL injection, and cross-site scripting are commonly employed in ethical hacking to identify vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "What does the Biba Integrity Model aim to achieve?",
+        "options": [
+            "Restricting unauthorized access",
+            "Ensuring system uptime",
+            "Preventing unauthorized data modification",
+            "Enhancing encryption protocols"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "The Biba Integrity Model aims to prevent unauthorized access and modification of data to maintain its integrity.",
+        "weight": 3
+    },
+    {
+        "question": "What is 'reconnaissance' in the context of ethical hacking?",
+        "options": [
+            "Gathering information about a target system",
+            "Performing denial-of-service attacks",
+            "Encrypting sensitive information",
+            "Conducting vulnerability scans"
+        ],
+        "correctAnswer": [0, 3],
+        "explanation": "Reconnaissance involves gathering information about the target system and conducting scans to identify vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "Which principle does the least privilege security model emphasize?",
+        "options": [
+            "Allowing unrestricted access",
+            "Enabling maximum user permissions",
+            "Restricting access to necessary resources",
+            "Enhancing user collaboration"
+        ],
+        "correctAnswer": [2],
+        "explanation": "The least privilege model ensures access is restricted to only what is necessary for a user's role.",
+        "weight": 5
+    },
+    {
+        "question": "Which security models are best suited for data integrity enforcement?",
+        "options": [
+            "Biba Integrity Model",
+            "Bell-LaPadula Model",
+            "Clark-Wilson Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "The Biba Integrity Model and Clark-Wilson Model focus on enforcing data integrity through strict access controls and transaction validation.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of payloads in ethical hacking?",
+        "options": [
+            "Executing malicious actions",
+            "Detecting system vulnerabilities",
+            "Analyzing traffic patterns",
+            "Enhancing data encryption"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Payloads in ethical hacking are used to execute specific malicious actions or exploits on the target system.",
+        "weight": 3
+    },
+    {
+        "question": "What is 'footprinting' in cybersecurity?",
+        "options": [
+            "Gathering data about a target system",
+            "Launching a phishing campaign",
+            "Installing antivirus software",
+            "Analyzing encrypted files"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting involves gathering detailed information about a target system, which is crucial in the reconnaissance phase of ethical hacking.",
+        "weight": 2
+    },
+    {
+        "question": "Which security model enforces mandatory access control (MAC) for heightened security?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model",
+            "Clark-Wilson Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model enforces mandatory access control (MAC) to ensure strict and secure data access.",
+        "weight": 4
+    },
+    {
+        "question": "What is the primary goal of penetration testing?",
+        "options": [
+            "Identifying system vulnerabilities",
+            "Improving system performance",
+            "Enhancing encryption methods",
+            "Optimizing user interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Penetration testing aims to identify vulnerabilities in systems before attackers can exploit them.",
+        "weight": 3
+    },
+    {
+        "question": "Which security model emphasizes protecting data from unauthorized modification?",
+        "options": [
+            "Biba Integrity Model",
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Biba Integrity Model focuses on preventing unauthorized modifications to maintain data integrity.",
+        "weight": 5
+    },
+    {
+        "question": "What is the purpose of ethical hacking?",
+        "options": [
+            "Strengthening cybersecurity",
+            "Identifying vulnerabilities",
+            "Enhancing internet speed",
+            "Gaining unauthorized access"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Ethical hacking aims to strengthen cybersecurity and identify vulnerabilities in systems.",
+        "weight": 4
+    },
+    {
+        "question": "Which security model uses roles to define access permissions?",
+        "options": [
+            "Role-Based Access Control Model",
+            "Bell-LaPadula Model",
+            "Mandatory Access Control Model",
+            "Clark-Wilson Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Role-Based Access Control Model assigns permissions based on the roles of users.",
+        "weight": 3
+    },
+    {
+        "question": "What does reconnaissance in ethical hacking involve?",
+        "options": [
+            "Collecting information about a target system",
+            "Launching phishing attacks",
+            "Installing malicious software",
+            "Encrypting sensitive data"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Reconnaissance involves gathering information about a target system to identify vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "Which principle is central to the least privilege security model?",
+        "options": [
+            "Allowing maximum user access",
+            "Restricting access based on necessity",
+            "Providing unrestricted permissions",
+            "Openly sharing data"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The least privilege model restricts access to only the resources necessary for the user's role.",
+        "weight": 5
+    },
+    {
+        "question": "Which security model prevents unauthorized information flow between levels?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Clark-Wilson Model",
+            "Biba Integrity Model",
+            "Role-Based Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model ensures data confidentiality by preventing unauthorized information flow between levels.",
+        "weight": 4
+    },
+    {
+        "question": "Which methods are commonly employed in ethical hacking?",
+        "options": [
+            "Phishing attacks",
+            "Denial-of-service attacks",
+            "Cross-site scripting",
+            "System optimization"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Ethical hacking often involves techniques like phishing, denial-of-service attacks, and cross-site scripting to test system vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "What does the Biba Integrity Model focus on?",
+        "options": [
+            "Data confidentiality",
+            "System availability",
+            "Data integrity",
+            "Open user access"
+        ],
+        "correctAnswer": [2],
+        "explanation": "The Biba Integrity Model focuses on maintaining data integrity through strict access controls.",
+        "weight": 4
+    },
+    {
+        "question": "What is 'footprinting' in ethical hacking?",
+        "options": [
+            "Collecting information about the target system",
+            "Performing phishing attacks",
+            "Encrypting sensitive data",
+            "Installing system patches"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting involves collecting detailed information about the target system to identify vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "What is the role of payloads in ethical hacking?",
+        "options": [
+            "Executing malicious actions",
+            "Performing security patches",
+            "Analyzing network traffic",
+            "Improving user interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Payloads in ethical hacking are used to execute specific malicious actions or exploits on the target system.",
+        "weight": 4
+    },
+    {
+        "question": "Which security model focuses on preventing unauthorized modification of data?",
+        "options": [
+            "Biba Integrity Model",
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Mandatory Access Control Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Biba Integrity Model is designed to prevent unauthorized modifications to data, ensuring its integrity.",
+        "weight": 5
+    },
+    {
+        "question": "What is the role of penetration testing in cybersecurity?",
+        "options": [
+            "Identifying system vulnerabilities",
+            "Strengthening encryption algorithms",
+            "Improving user experience",
+            "Detecting unauthorized access"
+        ],
+        "correctAnswer": [0, 3],
+        "explanation": "Penetration testing identifies system vulnerabilities and helps detect unauthorized access attempts.",
+        "weight": 4
+    },
+    {
+        "question": "Which methods are commonly used during the reconnaissance phase in ethical hacking?",
+        "options": [
+            "Scanning open ports",
+            "Collecting public domain information",
+            "Deploying ransomware",
+            "Encrypting sensitive files"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "During reconnaissance, hackers scan open ports and collect public information to assess vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "What does the Clark-Wilson Model aim to protect?",
+        "options": [
+            "Data confidentiality",
+            "Data integrity",
+            "System availability",
+            "Open access control"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The Clark-Wilson Model protects data integrity by enforcing controlled access and transaction validation.",
+        "weight": 5
+    },
+    {
+        "question": "What is 'footprinting' in the context of ethical hacking?",
+        "options": [
+            "Gathering data about a target system",
+            "Performing phishing attacks",
+            "Installing antivirus software",
+            "Analyzing encrypted files"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Footprinting involves gathering information about a target system to identify vulnerabilities.",
+        "weight": 2
+    },
+    {
+        "question": "Which security model enforces mandatory access control (MAC)?",
+        "options": [
+            "Bell-LaPadula Model",
+            "Role-Based Access Control Model",
+            "Discretionary Access Control Model",
+            "Biba Integrity Model"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The Bell-LaPadula Model enforces mandatory access control to ensure strict data security.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of payloads in ethical hacking?",
+        "options": [
+            "Executing specific malicious actions",
+            "Performing security audits",
+            "Optimizing system performance",
+            "Analyzing data traffic"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Payloads are used in ethical hacking to execute specific malicious actions or exploits on the target system.",
+        "weight": 4
+    },
+    {
+        "question": "Which principle is emphasized by the least privilege model?",
+        "options": [
+            "Maximum user access",
+            "Restricted access based on necessity",
+            "Open data sharing",
+            "Unrestricted user permissions"
+        ],
+        "correctAnswer": [1],
+        "explanation": "The least privilege model restricts access to resources based on necessity, ensuring minimal access rights.",
+        "weight": 5
+    },
+    {
+        "question": "What does the Biba Integrity Model prevent?",
+        "options": [
+            "Untrusted subjects from modifying data",
+            "Unauthorized information sharing",
+            "Excessive user access privileges",
+            "Unrestricted system availability"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "The Biba Integrity Model prevents untrusted subjects from modifying data and unauthorized sharing of information.",
+        "weight": 4
+    },
+    {
+        "question": "What is the primary goal of ethical hacking?",
+        "options": [
+            "Identifying vulnerabilities in systems",
+            "Improving system performance",
+            "Preventing cyberattacks",
+            "Strengthening encryption methods"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Ethical hacking aims to identify vulnerabilities and prevent cyberattacks by strengthening security measures.",
+        "weight": 3
+    }
+]

@@ -1,0 +1,1202 @@
+[
+    {
+        "question": "Which of the following are common threats to mobile security?",
+        "options": [
+            "Phishing attacks",
+            "Using strong passwords",
+            "Man-in-the-middle attacks",
+            "Malicious apps"
+        ],
+        "correctAnswer": [0, 2, 3],
+        "explanation": "Phishing attacks, man-in-the-middle attacks, and malicious apps are common threats in mobile security. Using strong passwords is a good security practice.",
+        "weight": 4
+    },
+    {
+        "question": "What is the primary goal of ethical hacking?",
+        "options": [
+            "Exploiting vulnerabilities for personal gain",
+            "Identifying and fixing vulnerabilities",
+            "Strengthening cybersecurity measures",
+            "Accessing unauthorized data"
+        ],
+        "correctAnswer": [1, 2],
+        "explanation": "Ethical hacking aims to identify and fix vulnerabilities and strengthen cybersecurity measures, all with authorized access.",
+        "weight": 3
+    },
+    {
+        "question": "Which of the following enhances mobile security?",
+        "options": [
+            "Installing apps only from trusted sources",
+            "Using outdated operating systems",
+            "Enabling two-factor authentication",
+            "Disabling encryption"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Installing apps from trusted sources and enabling two-factor authentication are key practices for enhancing mobile security.",
+        "weight": 5
+    },
+    {
+        "question": "What does reconnaissance in ethical hacking involve?",
+        "options": [
+            "Testing firewalls",
+            "Collecting information about the target",
+            "Launching phishing attacks",
+            "Analyzing system logs"
+        ],
+        "correctAnswer": [1],
+        "explanation": "Reconnaissance involves collecting information about the target system to identify potential vulnerabilities before launching any attacks.",
+        "weight": 2
+    },
+    {
+        "question": "Which risks are associated with using public Wi-Fi?",
+        "options": [
+            "Malware injection",
+            "Packet sniffing",
+            "End-to-end encryption",
+            "Man-in-the-middle attacks"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Public Wi-Fi networks can expose users to risks like malware injection, packet sniffing, and man-in-the-middle attacks. End-to-end encryption mitigates these risks.",
+        "weight": 4
+    },
+    {
+        "question": "Which step in ethical hacking ensures authorized access?",
+        "options": [
+            "Vulnerability scanning",
+            "Obtaining owner consent",
+            "Exploitation",
+            "Reconnaissance"
+        ],
+        "correctAnswer": [1],
+        "explanation": "Ethical hacking requires obtaining owner consent before conducting any tests, ensuring actions are authorized.",
+        "weight": 3
+    },
+    {
+        "question": "What is the importance of regular software updates?",
+        "options": [
+            "Improving device performance",
+            "Patching security vulnerabilities",
+            "Disabling encryption features",
+            "Reducing hardware compatibility issues"
+        ],
+        "correctAnswer": [1],
+        "explanation": "Regular software updates are crucial for patching security vulnerabilities and keeping devices secure.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are key tools used in ethical hacking?",
+        "options": [
+            "Wireshark",
+            "Kali Linux",
+            "Microsoft Office",
+            "Metasploit"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Wireshark, Kali Linux, and Metasploit are commonly used tools in ethical hacking for tasks like network analysis and exploitation.",
+        "weight": 4
+    },
+    {
+        "question": "What does 'jailbreaking' a mobile device mean?",
+        "options": [
+            "Removing manufacturer-imposed restrictions",
+            "Enhancing mobile device security",
+            "Installing unauthorized apps",
+            "Restoring the device to factory settings"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Jailbreaking removes restrictions imposed by the manufacturer, allowing installation of unauthorized apps, but it compromises security.",
+        "weight": 3
+    },
+    {
+        "question": "How does a Virtual Private Network (VPN) enhance mobile security?",
+        "options": [
+            "Encrypting internet traffic",
+            "Providing unlimited data usage",
+            "Protecting against malware",
+            "Masking IP addresses"
+        ],
+        "correctAnswer": [0, 3],
+        "explanation": "A VPN encrypts internet traffic and masks IP addresses, providing enhanced privacy and security for mobile users.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following measures enhances mobile app security?",
+        "options": [
+            "Regular penetration testing",
+            "Using hard-coded passwords",
+            "Code obfuscation",
+            "Enabling debug mode for end-users"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Regular penetration testing and code obfuscation help enhance mobile app security. Hard-coded passwords and enabling debug mode can create vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "Which of these techniques are used to detect mobile malware?",
+        "options": [
+            "Static analysis",
+            "Dynamic analysis",
+            "Regular backups",
+            "Code injection"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Static and dynamic analysis are effective techniques for detecting mobile malware. Regular backups and code injection are not detection methods.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of social engineering attacks?",
+        "options": [
+            "To exploit human psychology",
+            "To bypass technical security controls",
+            "To install firewalls",
+            "To promote cybersecurity awareness"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Social engineering attacks exploit human psychology and bypass technical controls to gain unauthorized access.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following methods are used in ethical hacking?",
+        "options": [
+            "Phishing",
+            "SQL injection",
+            "Denial-of-service attacks",
+            "Backdoor access"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Ethical hackers use methods like phishing, SQL injection, and denial-of-service attacks to test system vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "Which principle is crucial for ethical hacking?",
+        "options": [
+            "Maintaining confidentiality",
+            "Acquiring unauthorized access",
+            "Avoiding detection",
+            "Strengthening security"
+        ],
+        "correctAnswer": [0, 3],
+        "explanation": "Maintaining confidentiality and strengthening security are key principles for ethical hacking.",
+        "weight": 2
+    },
+    {
+        "question": "Which of the following features are critical in secure mobile applications?",
+        "options": [
+            "Secure authentication",
+            "Encryption",
+            "Unlimited permissions",
+            "Debugging mode enabled"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Secure authentication and encryption are critical features for secure mobile applications. Unlimited permissions and enabled debugging mode can create risks.",
+        "weight": 5
+    },
+    {
+        "question": "What is a rootkit primarily used for?",
+        "options": [
+            "Encrypting data",
+            "Hiding malicious activities",
+            "Enhancing app performance",
+            "Preventing unauthorized access"
+        ],
+        "correctAnswer": [1],
+        "explanation": "A rootkit is used to hide malicious activities and maintain unauthorized access to a system.",
+        "weight": 3
+    },
+    {
+        "question": "What are key indicators of mobile phishing attempts?",
+        "options": [
+            "Suspicious links",
+            "Trusted websites",
+            "Urgent requests",
+            "Secure communication"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Suspicious links and urgent requests are key indicators of mobile phishing attempts.",
+        "weight": 4
+    },
+    {
+        "question": "Which methods improve wireless network security?",
+        "options": [
+            "Using WPA3 encryption",
+            "Disabling SSID broadcast",
+            "Allowing public access",
+            "Utilizing weak passwords"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Using WPA3 encryption and disabling SSID broadcasts help improve wireless network security.",
+        "weight": 5
+    },
+    {
+        "question": "What is the purpose of a honeypot in cybersecurity?",
+        "options": [
+            "To detect unauthorized access",
+            "To store sensitive data",
+            "To educate users about phishing",
+            "To strengthen firewalls"
+        ],
+        "correctAnswer": [0],
+        "explanation": "A honeypot is used to detect and analyze unauthorized access attempts and potential threats.",
+        "weight": 3
+    },
+    {
+        "question": "Which of the following are signs of compromised mobile security?",
+        "options": [
+            "Unauthorized app installations",
+            "Battery draining rapidly",
+            "Secure VPN usage",
+            "Device overheating"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Unauthorized app installations, rapid battery draining, and device overheating can indicate compromised mobile security. Secure VPN usage strengthens security.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of vulnerability scanning in ethical hacking?",
+        "options": [
+            "To identify potential weaknesses",
+            "To exploit systems",
+            "To implement encryption",
+            "To enhance hardware performance"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Vulnerability scanning helps identify potential weaknesses in systems for further analysis and mitigation.",
+        "weight": 3
+    },
+    {
+        "question": "Which of the following improve mobile device security?",
+        "options": [
+            "Disabling unnecessary features",
+            "Enabling device encryption",
+            "Installing malware",
+            "Using public charging stations"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Disabling unnecessary features and enabling device encryption improve mobile device security. Installing malware and using public charging stations pose risks.",
+        "weight": 5
+    },
+    {
+        "question": "Which attack vectors are common in mobile security?",
+        "options": [
+            "Phishing",
+            "Wi-Fi sniffing",
+            "Ransomware",
+            "Application whitelisting"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Phishing, Wi-Fi sniffing, and ransomware are common attack vectors in mobile security. Application whitelisting is a protective measure.",
+        "weight": 4
+    },
+    {
+        "question": "How can ethical hackers use social engineering?",
+        "options": [
+            "To gain unauthorized access",
+            "To exploit human vulnerabilities",
+            "To improve user training",
+            "To patch vulnerabilities"
+        ],
+        "correctAnswer": [1],
+        "explanation": "Ethical hackers use social engineering to exploit human vulnerabilities and gain insight into weak security practices.",
+        "weight": 3
+    },
+    {
+        "question": "Which of these are preventive measures against phishing attacks?",
+        "options": [
+            "Avoiding suspicious links",
+            "Disabling firewalls",
+            "Educating users",
+            "Using outdated browsers"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Avoiding suspicious links and educating users are effective preventive measures against phishing attacks. Disabling firewalls and using outdated browsers increase risks.",
+        "weight": 2
+    },
+    {
+        "question": "What is the function of two-factor authentication in mobile security?",
+        "options": [
+            "Strengthening user authentication",
+            "Encrypting mobile data",
+            "Preventing app installations",
+            "Enhancing internet speed"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Two-factor authentication strengthens user authentication by requiring multiple forms of verification.",
+        "weight": 5
+    },
+    {
+        "question": "Which practices improve the security of mobile applications?",
+        "options": [
+            "Regular code reviews",
+            "Using hard-coded credentials",
+            "Securing APIs",
+            "Debugging in production environments"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Regular code reviews and securing APIs improve mobile application security. Hard-coded credentials and debugging in production environments can create vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following are examples of network security tools?",
+        "options": [
+            "Wireshark",
+            "Burp Suite",
+            "Nmap",
+            "Notepad"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Wireshark, Burp Suite, and Nmap are popular network security tools. Notepad is a text editor, not a security tool.",
+        "weight": 3
+    },
+    {
+        "question": "What does the term 'payload' refer to in ethical hacking?",
+        "options": [
+            "A piece of malicious code",
+            "A harmless testing tool",
+            "Encrypted user data",
+            "An application update"
+        ],
+        "correctAnswer": [0],
+        "explanation": "In ethical hacking, a 'payload' refers to a piece of malicious code designed to execute specific actions or exploits.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are examples of malware?",
+        "options": [
+            "Trojan horses",
+            "Adware",
+            "Worms",
+            "Firewall"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Trojan horses, adware, and worms are examples of malware. Firewalls, on the other hand, are used for protection.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of penetration testing?",
+        "options": [
+            "To identify vulnerabilities",
+            "To ensure system exploitation",
+            "To enhance system performance",
+            "To guarantee data loss"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Penetration testing is conducted to identify vulnerabilities in a system and address them before they can be exploited.",
+        "weight": 3
+    },
+    {
+        "question": "What is 'sandboxing' used for in cybersecurity?",
+        "options": [
+            "Isolating suspicious applications",
+            "Improving app performance",
+            "Encrypting sensitive data",
+            "Enhancing internet speed"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Sandboxing isolates suspicious applications to prevent them from affecting other parts of the system.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following methods are commonly used for authentication in mobile security?",
+        "options": [
+            "Biometric authentication",
+            "Password-based authentication",
+            "Token-based authentication",
+            "Debugging authentication"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Biometric, password-based, and token-based authentication methods are commonly used in mobile security. Debugging authentication is not a standard method.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of a digital certificate?",
+        "options": [
+            "Encrypting email messages",
+            "Ensuring online security",
+            "Authenticating identities",
+            "Accelerating website loading"
+        ],
+        "correctAnswer": [1, 2],
+        "explanation": "Digital certificates are used to ensure online security and authenticate identities during internet transactions.",
+        "weight": 3
+    },
+    {
+        "question": "Which of the following describes a 'man-in-the-middle' attack?",
+        "options": [
+            "An attacker intercepts communication between two parties",
+            "An attacker performs a denial-of-service attack",
+            "A user gains unauthorized access to a system",
+            "A hacker defaces a website"
+        ],
+        "correctAnswer": [0],
+        "explanation": "In a man-in-the-middle attack, an attacker intercepts communication between two parties without their knowledge.",
+        "weight": 5
+    },
+    {
+        "question": "Which network protocol is more secure for wireless communication?",
+        "options": [
+            "WEP",
+            "WPA2",
+            "FTP",
+            "POP3"
+        ],
+        "correctAnswer": [1],
+        "explanation": "WPA2 is more secure than WEP for wireless communication, while FTP and POP3 are unrelated protocols.",
+        "weight": 4
+    },
+    {
+        "question": "What are common goals of ethical hackers?",
+        "options": [
+            "Preventing cyber attacks",
+            "Enhancing security measures",
+            "Penetrating systems for malicious reasons",
+            "Identifying system vulnerabilities"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Ethical hackers aim to prevent cyber attacks, enhance security measures, and identify system vulnerabilities.",
+        "weight": 3
+    },
+    {
+        "question": "What is a key purpose of encryption in cybersecurity?",
+        "options": [
+            "Ensuring data confidentiality",
+            "Improving system performance",
+            "Strengthening physical security",
+            "Preventing unauthorized app installation"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Encryption ensures data confidentiality by converting data into a secure format that can only be read by authorized users.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are examples of social engineering tactics?",
+        "options": [
+            "Pretexting",
+            "Phishing",
+            "Using encryption",
+            "Baiting"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Pretexting, phishing, and baiting are common social engineering tactics used to manipulate victims.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following actions can protect against ransomware attacks?",
+        "options": [
+            "Regular data backups",
+            "Ignoring software updates",
+            "Using strong passwords",
+            "Installing antivirus software"
+        ],
+        "correctAnswer": [0, 2, 3],
+        "explanation": "Regular data backups, using strong passwords, and installing antivirus software help protect against ransomware attacks. Ignoring updates increases risks.",
+        "weight": 4
+    },
+    {
+        "question": "What does the term 'pharming' refer to in cybersecurity?",
+        "options": [
+            "Redirecting users to malicious websites",
+            "Encrypting sensitive data",
+            "Scanning systems for vulnerabilities",
+            "Testing firewall efficiency"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Pharming is a technique that redirects users to malicious websites, often to steal sensitive information.",
+        "weight": 3
+    },
+    {
+        "question": "Which types of data are commonly targeted in mobile device hacks?",
+        "options": [
+            "Personal photos",
+            "Banking information",
+            "Encrypted messages",
+            "Health records"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Hackers often target personal photos, banking information, and health records. Encrypted messages are harder to access.",
+        "weight": 5
+    },
+    {
+        "question": "What is the purpose of a firewall?",
+        "options": [
+            "Blocking unauthorized access",
+            "Enhancing device speed",
+            "Encrypting communications",
+            "Analyzing system vulnerabilities"
+        ],
+        "correctAnswer": [0],
+        "explanation": "A firewall helps block unauthorized access to networks and systems, acting as a security barrier.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following are characteristics of phishing emails?",
+        "options": [
+            "Urgent requests for action",
+            "Spelling errors",
+            "Secure digital signatures",
+            "Hyperlinks to malicious websites"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Phishing emails often include urgent requests, spelling errors, and hyperlinks to malicious websites. Secure digital signatures are a sign of authenticity.",
+        "weight": 3
+    },
+    {
+        "question": "Which practices help secure mobile devices from cyber threats?",
+        "options": [
+            "Using multi-factor authentication",
+            "Installing updates promptly",
+            "Disabling security features",
+            "Avoiding app permissions review"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Using multi-factor authentication and installing updates promptly are effective practices for securing mobile devices. Disabling security features increases risks.",
+        "weight": 5
+    },
+    {
+        "question": "What does 'SQL injection' refer to?",
+        "options": [
+            "Manipulating database queries",
+            "Analyzing network traffic",
+            "Encrypting sensitive data",
+            "Deleting malicious files"
+        ],
+        "correctAnswer": [0],
+        "explanation": "SQL injection involves manipulating database queries to gain unauthorized access or retrieve sensitive information.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following improve wireless network security?",
+        "options": [
+            "Using WPA3 encryption",
+            "Setting strong passwords",
+            "Enabling guest access",
+            "Disabling firewall protection"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Using WPA3 encryption and setting strong passwords improve wireless network security. Enabling guest access and disabling firewalls weaken it.",
+        "weight": 3
+    },
+    {
+        "question": "What is the function of anti-malware software?",
+        "options": [
+            "Detecting and removing malicious files",
+            "Enhancing system performance",
+            "Creating backup copies",
+            "Encrypting sensitive data"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Anti-malware software detects and removes malicious files from systems to maintain security.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are signs of a compromised mobile device?",
+        "options": [
+            "Unusual battery drainage",
+            "Unexpected app behavior",
+            "Secure operating system updates",
+            "Slow device performance"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Unusual battery drainage, unexpected app behavior, and slow performance can indicate a compromised mobile device.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following are techniques used for ethical hacking?",
+        "options": [
+            "Port scanning",
+            "Phishing",
+            "Exploit development",
+            "Application debugging"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Port scanning, phishing, and exploit development are techniques used for ethical hacking. Application debugging is unrelated.",
+        "weight": 4
+    },
+    {
+        "question": "What does 'buffer overflow' refer to in cybersecurity?",
+        "options": [
+            "Exceeding memory allocation in a program",
+            "Optimizing code efficiency",
+            "Securing data storage",
+            "Enhancing app performance"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Buffer overflow occurs when a program writes more data into a buffer than it can hold, potentially causing security vulnerabilities.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are secure practices for mobile device use?",
+        "options": [
+            "Disabling location services",
+            "Installing apps from trusted stores",
+            "Using public Wi-Fi without a VPN",
+            "Enabling encryption for sensitive data"
+        ],
+        "correctAnswer": [1, 3],
+        "explanation": "Installing apps from trusted stores and enabling encryption enhance mobile device security. Disabling location services may depend on user preference.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of 'honeypots' in cybersecurity?",
+        "options": [
+            "Detecting and studying malicious activities",
+            "Speeding up network connections",
+            "Encrypting system communications",
+            "Improving system performance"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Honeypots are used to detect and study malicious activities by attracting attackers to a controlled environment.",
+        "weight": 3
+    },
+    {
+        "question": "Which protocols are commonly used to secure mobile data transmission?",
+        "options": [
+            "TLS",
+            "SSL",
+            "HTTP",
+            "FTP"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "TLS and SSL are commonly used to secure mobile data transmission, while HTTP and FTP lack encryption.",
+        "weight": 5
+    },
+    {
+        "question": "What are common vulnerabilities found in web applications?",
+        "options": [
+            "Cross-site scripting (XSS)",
+            "SQL injection",
+            "Open redirects",
+            "Secure authentication"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Cross-site scripting (XSS), SQL injection, and open redirects are common vulnerabilities in web applications.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of a digital signature in cybersecurity?",
+        "options": [
+            "Authenticating sender identity",
+            "Encrypting data storage",
+            "Improving application performance",
+            "Creating system backups"
+        ],
+        "correctAnswer": [0],
+        "explanation": "A digital signature authenticates the sender's identity and ensures the integrity of the transmitted data.",
+        "weight": 3
+    },
+    {
+        "question": "Which techniques are used to secure mobile applications?",
+        "options": [
+            "Code obfuscation",
+            "Encrypting sensitive data",
+            "Hard-coding sensitive keys",
+            "Regular penetration testing"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Code obfuscation, encrypting sensitive data, and regular penetration testing are techniques to secure mobile applications.",
+        "weight": 5
+    },
+    {
+        "question": "What does the term 'ethical hacking' refer to?",
+        "options": [
+            "Testing systems with authorized access",
+            "Exploiting systems for malicious purposes",
+            "Identifying vulnerabilities for improvement",
+            "Gaining unauthorized data access"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Ethical hacking involves testing systems with authorized access to identify vulnerabilities and improve security.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following actions mitigate mobile security risks?",
+        "options": [
+            "Enabling screen locks",
+            "Using encrypted connections",
+            "Downloading apps from unknown sources",
+            "Avoiding software updates"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Enabling screen locks and using encrypted connections mitigate mobile security risks. Downloading apps from unknown sources increases risks.",
+        "weight": 3
+    },
+    {
+        "question": "Which of the following are common tools for network penetration testing?",
+        "options": [
+            "Nmap",
+            "Metasploit",
+            "Wireshark",
+            "Microsoft Excel"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Nmap, Metasploit, and Wireshark are widely used tools for network penetration testing. Microsoft Excel is not a penetration testing tool.",
+        "weight": 4
+    },
+    {
+        "question": "What does 'phishing' aim to achieve?",
+        "options": [
+            "Stealing sensitive information",
+            "Improving system performance",
+            "Hiding malicious files",
+            "Securing user data"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Phishing aims to steal sensitive information by deceiving users into providing credentials or personal data.",
+        "weight": 3
+    },
+    {
+        "question": "Which protocols are considered secure for email communication?",
+        "options": [
+            "SMTP with TLS",
+            "POP3 without encryption",
+            "IMAP with SSL",
+            "HTTP"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "SMTP with TLS and IMAP with SSL provide secure email communication by encrypting data. POP3 without encryption and HTTP are not secure.",
+        "weight": 5
+    },
+    {
+        "question": "What is a brute-force attack?",
+        "options": [
+            "Guessing passwords through trial and error",
+            "Exploiting software vulnerabilities",
+            "Intercepting network traffic",
+            "Launching denial-of-service attacks"
+        ],
+        "correctAnswer": [0],
+        "explanation": "A brute-force attack involves guessing passwords or encryption keys through trial and error until the correct one is found.",
+        "weight": 4
+    },
+    {
+        "question": "Which actions enhance mobile app security?",
+        "options": [
+            "Disabling unnecessary permissions",
+            "Using strong encryption protocols",
+            "Hard-coding sensitive information",
+            "Conducting regular security audits"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Disabling unnecessary permissions, using strong encryption protocols, and conducting security audits enhance app security. Hard-coding sensitive information poses risks.",
+        "weight": 3
+    },
+    {
+        "question": "What is the role of intrusion detection systems (IDS) in cybersecurity?",
+        "options": [
+            "Detecting unauthorized access",
+            "Encrypting sensitive data",
+            "Preventing hardware failures",
+            "Improving application performance"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Intrusion detection systems monitor network traffic and detect unauthorized access or suspicious activity.",
+        "weight": 5
+    },
+    {
+        "question": "Which types of encryption are commonly used in mobile security?",
+        "options": [
+            "AES",
+            "RSA",
+            "MD5",
+            "SHA-256"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "AES and RSA are widely used encryption methods in mobile security. MD5 and SHA-256 are hashing algorithms, not encryption.",
+        "weight": 4
+    },
+    {
+        "question": "What is the objective of cross-site scripting (XSS) attacks?",
+        "options": [
+            "Injecting malicious scripts into web pages",
+            "Exploiting database vulnerabilities",
+            "Performing denial-of-service attacks",
+            "Encrypting sensitive data"
+        ],
+        "correctAnswer": [0],
+        "explanation": "XSS attacks involve injecting malicious scripts into web pages to execute on users' browsers, often to steal sensitive information.",
+        "weight": 3
+    },
+    {
+        "question": "How do security patches help in cybersecurity?",
+        "options": [
+            "Fixing vulnerabilities",
+            "Increasing system performance",
+            "Preventing future attacks",
+            "Enhancing graphical interfaces"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Security patches fix vulnerabilities in software and help prevent potential future attacks.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following is an example of multi-factor authentication?",
+        "options": [
+            "Using a password and security question",
+            "Using a password and biometric verification",
+            "Entering a PIN and receiving a one-time code",
+            "Using just a fingerprint"
+        ],
+        "correctAnswer": [1, 2],
+        "explanation": "Multi-factor authentication combines two or more factors, such as a password and biometric verification, or a PIN and a one-time code.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of a Virtual Private Network (VPN)?",
+        "options": [
+            "Encrypting internet traffic",
+            "Masking IP addresses",
+            "Preventing malware infections",
+            "Improving network speed"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "A VPN encrypts internet traffic and masks IP addresses to enhance privacy and security. It does not prevent malware infections or improve network speed.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following are examples of malware?",
+        "options": [
+            "Spyware",
+            "Adware",
+            "Ransomware",
+            "Password managers"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Spyware, adware, and ransomware are types of malware. Password managers are security tools.",
+        "weight": 3
+    },
+    {
+        "question": "What is 'pharming' in cybersecurity?",
+        "options": [
+            "Redirecting users to fake websites",
+            "Encrypting sensitive data",
+            "Preventing phishing attacks",
+            "Enhancing network speed"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Pharming is a cyberattack that redirects users to fake websites to steal sensitive information.",
+        "weight": 5
+    },
+    {
+        "question": "What is the role of encryption in data security?",
+        "options": [
+            "Ensuring data confidentiality",
+            "Improving system performance",
+            "Preventing malware infections",
+            "Enhancing graphical user interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Encryption ensures data confidentiality by converting information into a secure format readable only with a key.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following mitigate the risks of public Wi-Fi networks?",
+        "options": [
+            "Using a VPN",
+            "Avoiding sensitive transactions",
+            "Disabling firewalls",
+            "Connecting to unencrypted networks"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Using a VPN and avoiding sensitive transactions mitigate risks of public Wi-Fi networks. Disabling firewalls and connecting to unencrypted networks increase risks.",
+        "weight": 3
+    },
+    {
+        "question": "What is the primary goal of ethical hacking?",
+        "options": [
+            "Strengthening system security",
+            "Exploiting vulnerabilities maliciously",
+            "Conducting unauthorized tests",
+            "Disabling firewalls"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The primary goal of ethical hacking is to strengthen system security by identifying and fixing vulnerabilities.",
+        "weight": 5
+    },
+    {
+        "question": "Which practices enhance mobile app security?",
+        "options": [
+            "Encrypting sensitive data",
+            "Conducting regular code reviews",
+            "Hard-coding passwords",
+            "Using debugging mode in production"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Encrypting sensitive data and conducting regular code reviews enhance mobile app security. Hard-coding passwords and using debugging mode in production increase risks.",
+        "weight": 4
+    },
+    {
+        "question": "What is a common goal of penetration testing?",
+        "options": [
+            "Identifying vulnerabilities",
+            "Improving software performance",
+            "Creating encryption algorithms",
+            "Enhancing graphical interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "The primary goal of penetration testing is to identify vulnerabilities in systems before attackers exploit them.",
+        "weight": 3
+    },
+    {
+        "question": "What does 'social engineering' rely on?",
+        "options": [
+            "Exploiting human psychology",
+            "Technical vulnerabilities",
+            "Advanced cryptographic techniques",
+            "System performance improvement"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Social engineering relies on exploiting human psychology to manipulate individuals and gain unauthorized access to systems.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are secure practices for wireless networks?",
+        "options": [
+            "Using WPA3 encryption",
+            "Disabling SSID broadcast",
+            "Allowing guest access",
+            "Using weak passwords"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Using WPA3 encryption and disabling SSID broadcasts improve wireless network security. Allowing guest access and using weak passwords increase risks.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of regular software updates?",
+        "options": [
+            "Patching security vulnerabilities",
+            "Adding new features",
+            "Improving system performance",
+            "Preventing unauthorized access"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Regular software updates patch security vulnerabilities, add new features, and prevent unauthorized access while improving system performance.",
+        "weight": 4
+    },
+    {
+        "question": "What is a common characteristic of ransomware?",
+        "options": [
+            "Encrypting files and demanding a ransom",
+            "Improving system performance",
+            "Deleting all user data",
+            "Creating secure backups"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Ransomware encrypts user files and demands a ransom to restore access.",
+        "weight": 5
+    },
+    {
+        "question": "What does 'shoulder surfing' involve in cybersecurity?",
+        "options": [
+            "Observing someone entering sensitive information",
+            "Using advanced cryptographic techniques",
+            "Intercepting network traffic",
+            "Injecting malicious scripts into websites"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Shoulder surfing involves observing someone entering sensitive information, such as passwords or PINs, to gain unauthorized access.",
+        "weight": 3
+    },
+    {
+        "question": "Which practices improve wireless network security?",
+        "options": [
+            "Changing default router passwords",
+            "Disabling guest network access",
+            "Using outdated encryption protocols",
+            "Enabling firewalls"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Changing default passwords, disabling guest access, and enabling firewalls enhance wireless network security. Outdated encryption protocols reduce security.",
+        "weight": 4
+    },
+    {
+        "question": "What is the role of two-factor authentication in cybersecurity?",
+        "options": [
+            "Strengthening user authentication",
+            "Encrypting sensitive data",
+            "Improving internet speed",
+            "Disabling unauthorized applications"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Two-factor authentication strengthens user authentication by requiring multiple forms of verification.",
+        "weight": 5
+    },
+    {
+        "question": "What is a 'zero-day vulnerability'?",
+        "options": [
+            "A security flaw unknown to the vendor",
+            "A fully patched security vulnerability",
+            "An outdated hardware issue",
+            "A backup system error"
+        ],
+        "correctAnswer": [0],
+        "explanation": "A zero-day vulnerability is a security flaw unknown to the vendor, making it susceptible to exploitation until patched.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following reduce risks associated with mobile devices?",
+        "options": [
+            "Installing trusted apps",
+            "Using strong passwords",
+            "Avoiding operating system updates",
+            "Enabling encryption"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Installing trusted apps, using strong passwords, and enabling encryption reduce mobile security risks. Avoiding updates increases risks.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of network firewalls?",
+        "options": [
+            "Blocking unauthorized access",
+            "Enhancing data encryption",
+            "Preventing hardware failures",
+            "Improving device speed"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Network firewalls block unauthorized access and monitor traffic to protect systems from external threats.",
+        "weight": 5
+    },
+    {
+        "question": "Which methods are commonly used in penetration testing?",
+        "options": [
+            "SQL injection",
+            "Phishing",
+            "Denial-of-service attacks",
+            "Hardware upgrades"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Penetration testing often involves methods like SQL injection, phishing, and denial-of-service attacks to identify vulnerabilities.",
+        "weight": 4
+    },
+    {
+        "question": "What is the function of anti-phishing software?",
+        "options": [
+            "Detecting and blocking phishing attempts",
+            "Enhancing system performance",
+            "Encrypting sensitive data",
+            "Creating data backups"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Anti-phishing software detects and blocks phishing attempts to protect users from fraudulent activities.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of penetration testing?",
+        "options": [
+            "Identifying vulnerabilities in systems",
+            "Enhancing hardware performance",
+            "Encrypting user data",
+            "Improving graphical interfaces"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Penetration testing identifies vulnerabilities in systems, helping to prevent exploitation by attackers.",
+        "weight": 4
+    },
+    {
+        "question": "Which methods are used to secure mobile applications?",
+        "options": [
+            "Regular security audits",
+            "Using encryption",
+            "Hard-coding sensitive data",
+            "Disabling multi-factor authentication"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Regular security audits and using encryption are methods to secure mobile applications. Hard-coding sensitive data and disabling multi-factor authentication increase vulnerabilities.",
+        "weight": 5
+    },
+    {
+        "question": "What is the role of a firewall in network security?",
+        "options": [
+            "Preventing unauthorized access",
+            "Improving system performance",
+            "Encrypting sensitive data",
+            "Detecting phishing emails"
+        ],
+        "correctAnswer": [0],
+        "explanation": "A firewall prevents unauthorized access to networks by monitoring and controlling incoming and outgoing traffic.",
+        "weight": 3
+    },
+    {
+        "question": "Which of the following describe phishing attacks?",
+        "options": [
+            "Deceiving users into revealing sensitive information",
+            "Encrypting files for ransom",
+            "Manipulating database queries",
+            "Intercepting network traffic"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Phishing attacks deceive users into revealing sensitive information through fraudulent emails or websites.",
+        "weight": 4
+    },
+    {
+        "question": "What is a common vulnerability associated with public Wi-Fi networks?",
+        "options": [
+            "Man-in-the-middle attacks",
+            "Secure VPN connections",
+            "Encrypted communication",
+            "High-speed data transfer"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Man-in-the-middle attacks are a common vulnerability in public Wi-Fi networks, compromising communication security.",
+        "weight": 5
+    },
+    {
+        "question": "Which tools are commonly used for ethical hacking?",
+        "options": [
+            "Kali Linux",
+            "Wireshark",
+            "Metasploit",
+            "Microsoft Word"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "Kali Linux, Wireshark, and Metasploit are widely used tools for ethical hacking. Microsoft Word is not a hacking tool.",
+        "weight": 4
+    },
+    {
+        "question": "Which of the following improve wireless network security?",
+        "options": [
+            "Changing default passwords",
+            "Enabling WPA3 encryption",
+            "Allowing unrestricted guest access",
+            "Disabling firewalls"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Changing default passwords and enabling WPA3 encryption improve wireless network security. Allowing unrestricted guest access and disabling firewalls weaken it.",
+        "weight": 3
+    },
+    {
+        "question": "What is the function of encryption in cybersecurity?",
+        "options": [
+            "Securing data by converting it into unreadable format",
+            "Improving system performance",
+            "Detecting malware",
+            "Creating backup copies"
+        ],
+        "correctAnswer": [0],
+        "explanation": "Encryption secures data by converting it into an unreadable format accessible only with a decryption key.",
+        "weight": 5
+    },
+    {
+        "question": "Which of the following are indicators of phishing attempts?",
+        "options": [
+            "Suspicious hyperlinks",
+            "Urgent requests for personal information",
+            "Well-crafted, verified emails",
+            "Secure encryption protocols"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Suspicious hyperlinks and urgent requests for personal information are common indicators of phishing attempts.",
+        "weight": 4
+    },
+    {
+        "question": "Which practices enhance mobile device security?",
+        "options": [
+            "Installing updates promptly",
+            "Using strong passwords",
+            "Disabling screen locks",
+            "Enabling encryption"
+        ],
+        "correctAnswer": [0, 1, 3],
+        "explanation": "Installing updates, using strong passwords, and enabling encryption enhance mobile device security, while disabling screen locks reduces security.",
+        "weight": 3
+    }
+]

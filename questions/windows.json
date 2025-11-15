@@ -1,0 +1,746 @@
+[
+    {
+        "question": "Which Windows feature encrypts an entire disk to protect data?",
+        "options": [
+            "Windows Defender - A built-in antivirus tool",
+            "BitLocker - A full-disk encryption feature",
+            "EFS - Encrypting File System for individual files",
+            "Firewall - A network security feature"
+        ],
+        "correctAnswer": 1,
+        "explanation": "BitLocker provides full-disk encryption using AES to protect data at rest, especially useful for securing devices against physical theft.",
+        "weight": 3
+    },
+    {
+        "question": "What is the primary purpose of the Windows Registry in security?",
+        "options": [
+            "To store hardware specifications",
+            "To manage user permissions and system settings",
+            "To log network traffic",
+            "To encrypt sensitive files"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Windows Registry stores configuration settings and permissions, making it a critical component for security policy enforcement and a target for attackers.",
+        "weight": 2
+    },
+    {
+        "question": "Which tools can enumerate user accounts on a Windows system?",
+        "options": [
+            "Netcat - A networking utility",
+            "Net User - A command-line user management tool",
+            "Mimikatz - A credential extraction tool",
+            "Task Manager - A system monitoring tool"
+        ],
+        "correctAnswer": [1, 2],
+        "explanation": "Net User lists user accounts via command line, while Mimikatz extracts credentials and enumerates users from memory, both valuable in ethical hacking.",
+        "weight": 4
+    },
+    {
+        "question": "Which protocol is used by Windows for secure remote desktop access?",
+        "options": [
+            "SSH - Secure Shell",
+            "RDP - Remote Desktop Protocol",
+            "Telnet - An insecure protocol",
+            "VPN - Virtual Private Network"
+        ],
+        "correctAnswer": 1,
+        "explanation": "RDP is the default protocol for Windows Remote Desktop, secured with encryption but historically vulnerable to exploits like BlueKeep.",
+        "weight": 2
+    },
+    {
+        "question": "What does the Local Security Authority (LSA) manage in Windows?",
+        "options": [
+            "Disk encryption",
+            "User authentication and security policies",
+            "Network traffic monitoring",
+            "Antivirus updates"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The LSA authenticates users, enforces security policies, and issues tokens, working with the SAM to validate credentials.",
+        "weight": 3
+    },
+    {
+        "question": "Which log file tracks failed login attempts in Windows?",
+        "options": [
+            "Application Log - Software events",
+            "Security Log - Security events",
+            "System Log - OS events",
+            "Setup Log - Installation events"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Security Log records login attempts, policy changes, and other security events, critical for auditing and forensics.",
+        "weight": 1
+    },
+    {
+        "question": "Which vulnerability exploits the Task Scheduler for privilege escalation?",
+        "options": [
+            "EternalBlue - SMB exploit",
+            "ALPC Vulnerability - Task Scheduler exploit",
+            "BlueKeep - RDP exploit",
+            "Meltdown - CPU flaw"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The ALPC vulnerability (e.g., CVE-2018-8440) exploits Task Scheduler to gain SYSTEM privileges in Windows.",
+        "weight": 5
+    },
+    {
+        "question": "Which command dumps the SAM database on a Windows system?",
+        "options": [
+            "reg save HKLM\\SAM sam.hive - Exports SAM hive",
+            "netstat - Network statistics",
+            "dir - Directory listing",
+            "tasklist - Process listing"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'reg save' command exports the SAM registry hive containing hashed credentials, useful for offline password analysis.",
+        "weight": 4
+    },
+    {
+        "question": "Which component manages Group Policy Objects (GPOs) in Windows?",
+        "options": [
+            "Active Directory - Centralized management",
+            "Task Scheduler - Task automation",
+            "Windows Update - Patch management",
+            "Control Panel - User settings"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Active Directory manages GPOs to enforce security settings and configurations across a Windows network.",
+        "weight": 3
+    },
+    {
+        "question": "What does a 'Pass-the-Hash' attack target in Windows?",
+        "options": [
+            "NTLM hashes - Authentication hashes",
+            "Kerberos tickets - Network authentication",
+            "SAM database - Local credentials",
+            "All of the above"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Pass-the-Hash uses NTLM hashes, often extracted from the SAM or memory, to authenticate without the plaintext password.",
+        "weight": 5
+    },
+    {
+        "question": "Which Windows tool can disable User Account Control (UAC)?",
+        "options": [
+            "Regedit - Registry Editor",
+            "Taskmgr - Task Manager",
+            "Netsh - Network Shell",
+            "Cmd - Command Prompt"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Regedit can modify the registry key (e.g., EnableLUA) to disable UAC, though this requires admin rights.",
+        "weight": 3
+    },
+    {
+        "question": "What is the default port for Windows Remote Desktop Protocol (RDP)?",
+        "options": [
+            "22 - SSH",
+            "3389 - RDP",
+            "445 - SMB",
+            "1433 - SQL Server"
+        ],
+        "correctAnswer": 1,
+        "explanation": "RDP uses port 3389 by default, a common target for brute-force attacks if exposed.",
+        "weight": 2
+    },
+    {
+        "question": "Which PowerShell cmdlet retrieves Windows event logs?",
+        "options": [
+            "Get-Process - Lists processes",
+            "Get-EventLog - Retrieves event logs",
+            "Get-Service - Lists services",
+            "Get-NetAdapter - Network adapters"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Get-EventLog retrieves logs from the Windows Event Viewer, useful for security auditing.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows feature prevents execution of unsigned code?",
+        "options": [
+            "DEP - Data Execution Prevention",
+            "AppLocker - Application control",
+            "UAC - User Account Control",
+            "Windows Defender - Antivirus"
+        ],
+        "correctAnswer": 1,
+        "explanation": "AppLocker restricts software execution based on policies, such as allowing only signed code.",
+        "weight": 4
+    },
+    {
+        "question": "What is the purpose of the 'net localgroup' command?",
+        "options": [
+            "Lists network connections",
+            "Manages local group memberships",
+            "Configures firewall rules",
+            "Displays system uptime"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'net localgroup' command manages local group memberships, such as adding users to Administrators.",
+        "weight": 2
+    },
+    {
+        "question": "Which Windows service handles Kerberos authentication?",
+        "options": [
+            "Server - File sharing",
+            "Workstation - Network client",
+            "KDC - Key Distribution Center",
+            "Netlogon - Authentication service"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The KDC (Key Distribution Center) service in Windows handles Kerberos authentication for domain environments.",
+        "weight": 3
+    },
+    {
+        "question": "What does the 'whoami /all' command display?",
+        "options": [
+            "Network configuration",
+            "User privileges and group memberships",
+            "Running processes",
+            "Disk usage"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'whoami /all' command shows detailed user information, including SIDs, privileges, and group memberships.",
+        "weight": 2
+    },
+    {
+        "question": "Which Windows exploit targets SMBv1?",
+        "options": [
+            "EternalBlue - SMB exploit",
+            "BlueKeep - RDP exploit",
+            "ALPC - Task Scheduler exploit",
+            "Spectre - CPU flaw"
+        ],
+        "correctAnswer": 0,
+        "explanation": "EternalBlue exploits a vulnerability in SMBv1 (CVE-2017-0144), famously used by WannaCry ransomware.",
+        "weight": 5
+    },
+    {
+        "question": "Which registry hive stores user-specific settings?",
+        "options": [
+            "HKLM - Hardware and system settings",
+            "HKCU - Current user settings",
+            "HKCR - Class registration",
+            "HKU - All users"
+        ],
+        "correctAnswer": 1,
+        "explanation": "HKCU (HKEY_CURRENT_USER) stores settings specific to the currently logged-in user.",
+        "weight": 2
+    },
+    {
+        "question": "What does the 'netstat -ano' command display?",
+        "options": [
+            "Active network connections with PIDs",
+            "User account details",
+            "System hardware info",
+            "Event log entries"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'netstat -ano' command lists active connections, ports, and process IDs, useful for identifying suspicious activity.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows feature enforces mandatory access control?",
+        "options": [
+            "UAC - User Account Control",
+            "MAC - Mandatory Access Control",
+            "Windows Defender - Antivirus",
+            "BitLocker - Disk encryption"
+        ],
+        "correctAnswer": 0,
+        "explanation": "UAC enforces mandatory access control by prompting for elevation, preventing unauthorized changes.",
+        "weight": 3
+    },
+    {
+        "question": "Which tool extracts plaintext passwords from memory?",
+        "options": [
+            "Cain & Abel - Password recovery",
+            "Mimikatz - Credential extraction",
+            "Wireshark - Network analysis",
+            "Nmap - Port scanning"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Mimikatz extracts plaintext passwords, hashes, and Kerberos tickets from memory in Windows.",
+        "weight": 5
+    },
+    {
+        "question": "What is the purpose of the 'schtasks' command?",
+        "options": [
+            "Manages scheduled tasks",
+            "Lists network shares",
+            "Configures firewall rules",
+            "Displays user sessions"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'schtasks' command creates, deletes, or modifies scheduled tasks, often exploited for persistence.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows component logs system boot events?",
+        "options": [
+            "Event Viewer - System Log",
+            "Task Manager - Performance",
+            "Registry - HKLM",
+            "PowerShell - Event logs"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The System Log in Event Viewer records boot events, crashes, and driver failures.",
+        "weight": 2
+    },
+    {
+        "question": "What does the 'gpupdate /force' command do?",
+        "options": [
+            "Restarts the system",
+            "Forces Group Policy updates",
+            "Disables firewall",
+            "Lists active users"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'gpupdate /force' command refreshes Group Policy settings immediately, enforcing security policies.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows service manages file sharing?",
+        "options": [
+            "Server - SMB service",
+            "Workstation - Client service",
+            "Netlogon - Authentication",
+            "Browser - Network discovery"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Server service enables SMB file and printer sharing in Windows.",
+        "weight": 2
+    },
+    {
+        "question": "What is the default encryption algorithm for BitLocker?",
+        "options": [
+            "DES - Data Encryption Standard",
+            "AES - Advanced Encryption Standard",
+            "RSA - Rivest-Shamir-Adleman",
+            "3DES - Triple DES"
+        ],
+        "correctAnswer": 1,
+        "explanation": "BitLocker uses AES (typically 128-bit or 256-bit) for full-disk encryption.",
+        "weight": 3
+    },
+    {
+        "question": "Which command lists all running services?",
+        "options": [
+            "net start - Lists started services",
+            "sc query - Lists all services",
+            "tasklist - Lists processes",
+            "services.msc - GUI tool"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'sc query' command lists all services and their states on a Windows system.",
+        "weight": 2
+    },
+    {
+        "question": "What does the 'wevtutil' command do?",
+        "options": [
+            "Manages event logs",
+            "Configures network settings",
+            "Lists user accounts",
+            "Encrypts files"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'wevtutil' command manages Windows event logs, allowing export, query, or clearing of logs.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows exploit targets RDP?",
+        "options": [
+            "EternalBlue - SMB exploit",
+            "BlueKeep - RDP exploit",
+            "ALPC - Task Scheduler exploit",
+            "Spectre - CPU flaw"
+        ],
+        "correctAnswer": 1,
+        "explanation": "BlueKeep (CVE-2019-0708) is a remote code execution vulnerability in RDP, affecting older Windows versions.",
+        "weight": 5
+    },
+    {
+        "question": "What is the purpose of the 'icacls' command?",
+        "options": [
+            "Lists network interfaces",
+            "Manages file and folder permissions",
+            "Displays system info",
+            "Schedules tasks"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'icacls' command manages NTFS permissions, granting or denying access to files and folders.",
+        "weight": 3
+    },
+    {
+        "question": "Which PowerShell cmdlet disables Windows Firewall?",
+        "options": [
+            "Set-NetFirewallProfile - Manages firewall settings",
+            "Stop-Service - Stops services",
+            "Disable-NetAdapter - Disables network",
+            "Remove-Item - Deletes files"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'Set-NetFirewallProfile -Enabled False' cmdlet disables the Windows Firewall for specified profiles.",
+        "weight": 4
+    },
+    {
+        "question": "What does the 'net share' command display?",
+        "options": [
+            "Active network shares",
+            "User account details",
+            "Running processes",
+            "Event logs"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'net share' command lists or manages network shares on a Windows system.",
+        "weight": 2
+    },
+    {
+        "question": "Which registry key controls Windows startup programs?",
+        "options": [
+            "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "HKLM\\System\\CurrentControlSet",
+            "HKCU\\System\\Startup"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Both HKLM and HKCU 'Run' keys specify programs that start automatically with Windows, often targeted for persistence.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of the 'syskey' utility?",
+        "options": [
+            "Encrypts the SAM database",
+            "Manages system services",
+            "Configures network settings",
+            "Monitors CPU usage"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'syskey' utility (deprecated) encrypts the SAM database with a startup key for added security.",
+        "weight": 4
+    },
+    {
+        "question": "Which Windows feature protects against buffer overflows?",
+        "options": [
+            "DEP - Data Execution Prevention",
+            "UAC - User Account Control",
+            "BitLocker - Disk encryption",
+            "EFS - File encryption"
+        ],
+        "correctAnswer": 0,
+        "explanation": "DEP prevents code execution in memory regions marked as data, mitigating buffer overflow attacks.",
+        "weight": 3
+    },
+    {
+        "question": "What does the 'wmic process list' command do?",
+        "options": [
+            "Lists network connections",
+            "Lists running processes",
+            "Configures firewall rules",
+            "Displays user accounts"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'wmic process list' command provides detailed information about running processes on a Windows system.",
+        "weight": 2
+    },
+    {
+        "question": "Which protocol does Windows use for domain authentication?",
+        "options": [
+            "NTLM - Older authentication protocol",
+            "Kerberos - Secure domain authentication",
+            "SMB - File sharing protocol",
+            "LDAP - Directory access"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kerberos is the default protocol for domain authentication in Windows Active Directory environments.",
+        "weight": 3
+    },
+    {
+        "question": "What is the purpose of the 'auditpol' command?",
+        "options": [
+            "Manages audit policies",
+            "Lists network shares",
+            "Configures services",
+            "Displays system uptime"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'auditpol' command configures and manages audit policies, controlling what events are logged.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows tool monitors real-time system performance?",
+        "options": [
+            "Task Manager - Basic monitoring",
+            "Resource Monitor - Detailed monitoring",
+            "Event Viewer - Log analysis",
+            "Registry Editor - Configuration"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Resource Monitor provides detailed real-time data on CPU, memory, disk, and network usage.",
+        "weight": 2
+    },
+    {
+        "question": "What does the 'net accounts' command configure?",
+        "options": [
+            "Network settings",
+            "Account lockout and password policies",
+            "Firewall rules",
+            "Service states"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'net accounts' command sets password policies and account lockout thresholds.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows vulnerability allows remote code execution via SMB?",
+        "options": [
+            "EternalBlue - SMB exploit",
+            "BlueKeep - RDP exploit",
+            "ALPC - Task Scheduler exploit",
+            "Meltdown - CPU flaw"
+        ],
+        "correctAnswer": 0,
+        "explanation": "EternalBlue exploits SMBv1, enabling remote code execution, as seen in WannaCry and NotPetya.",
+        "weight": 5
+    },
+    {
+        "question": "Which Windows command displays the current user’s SID?",
+        "options": [
+            "net user - Lists user accounts",
+            "whoami /user - Displays user SID",
+            "systeminfo - System details",
+            "tasklist - Process list"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The 'whoami /user' command displays the Security Identifier (SID) of the current user, critical for identifying accounts in security contexts.",
+        "weight": 2
+    },
+    {
+        "question": "What tools can manage Extensible Storage Engine databases in Windows?",
+        "options": [
+            "esentutl - Manages ESE databases",
+            "regedit - Registry editor",
+            "netstat - Network statistics",
+            "dism - Image management"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'esentutl' command manages ESE databases, such as those used by Active Directory, for repair or recovery.",
+        "weight": 3
+    },
+    {
+        "question": "Which Windows features ensure secure boot?",
+        "options": [
+            "Secure Boot - UEFI feature",
+            "BitLocker - Disk encryption",
+            "UAC - User Account Control",
+            "DEP - Data Execution Prevention"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Secure Boot ensures trusted firmware and OS loaders, while BitLocker can integrate with it to secure the boot process.",
+        "weight": 4
+    },
+    {
+        "question": "Which commands display network computers or shares?",
+        "options": [
+            "net view - Network computers and shares",
+            "ipconfig - Network config",
+            "net share - Local shares",
+            "dir - Directory listing"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "'net view' lists network computers and shares, while 'net share' shows local shares on the system.",
+        "weight": 2
+    },
+    {
+        "question": "Which PowerShell cmdlets can stop a service?",
+        "options": [
+            "Stop-Service - Stops services",
+            "Get-Process - Lists processes",
+            "Set-Service - Modifies service",
+            "Remove-NetFirewallRule - Deletes rules"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "'Stop-Service' directly stops a service, and 'Set-Service' can stop it by changing its status.",
+        "weight": 3
+    },
+    {
+        "question": "Which tools query registry values in Windows?",
+        "options": [
+            "reg query - Queries registry",
+            "regedit - Registry editor",
+            "netsh - Network shell",
+            "cmd - Command prompt"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "'reg query' retrieves specific registry values, and 'regedit' allows viewing and querying via GUI.",
+        "weight": 2
+    },
+    {
+        "question": "Which techniques escalate privileges via token theft?",
+        "options": [
+            "Token Impersonation - Steals tokens",
+            "Pass-the-Hash - Uses NTLM hashes",
+            "Mimikatz - Extracts credentials",
+            "BlueKeep - RDP exploit"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "Token Impersonation steals tokens, and Mimikatz facilitates this by extracting them from memory.",
+        "weight": 5
+    },
+    {
+        "question": "Which commands test network connectivity?",
+        "options": [
+            "ping - Tests connectivity",
+            "tracert - Traces route",
+            "netstat - Network stats",
+            "ipconfig - Network config"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "'ping' tests basic connectivity, and 'tracert' traces the route, both verifying network reachability.",
+        "weight": 1
+    },
+    {
+        "question": "Which tools enumerate Windows services remotely?",
+        "options": [
+            "PsService - Service management",
+            "sc query - Service listing",
+            "net start - Started services",
+            "taskmgr - Task Manager"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "PsService (Sysinternals) and 'sc query' can enumerate services remotely with proper permissions.",
+        "weight": 4
+    },
+    {
+        "question": "What manages Windows images and features?",
+        "options": [
+            "dism - Image management",
+            "sfc - System file checker",
+            "chkdsk - Disk checker",
+            "cmd - Command prompt"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'dism' command manages Windows images, updates, and features, crucial for system maintenance.",
+        "weight": 3
+    },
+    {
+        "question": "Which features mitigate ROP attacks?",
+        "options": [
+            "ASLR - Address Space Layout Randomization",
+            "DEP - Data Execution Prevention",
+            "UAC - User Account Control",
+            "EFS - File encryption"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "ASLR randomizes memory addresses, and DEP prevents code execution in data regions, both countering ROP.",
+        "weight": 4
+    },
+    {
+        "question": "Which commands show network connections with executables?",
+        "options": [
+            "netstat -b - Connections with binaries",
+            "netstat -ano - Connections with PIDs",
+            "tasklist - Process list",
+            "ipconfig - Network config"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "'netstat -b' shows executables, and 'netstat -ano' includes PIDs, linking connections to processes.",
+        "weight": 3
+    },
+    {
+        "question": "Which PowerShell cmdlets create a new user?",
+        "options": [
+            "New-LocalUser - Creates local user",
+            "New-ADUser - Creates AD user",
+            "Set-Service - Modifies service",
+            "Remove-Item - Deletes item"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "'New-LocalUser' creates local users, and 'New-ADUser' creates domain users in Active Directory.",
+        "weight": 2
+    },
+    {
+        "question": "Which commands copy files effectively in Windows?",
+        "options": [
+            "robocopy - Robust file copy",
+            "copy - Basic file copy",
+            "xcopy - Extended file copy",
+            "move - Moves files"
+        ],
+        "correctAnswer": [0, 2],
+        "explanation": "'robocopy' and 'xcopy' provide advanced file copying options, useful for backups or data exfiltration.",
+        "weight": 3
+    },
+    {
+        "question": "Which methods bypass User Account Control (UAC)?",
+        "options": [
+            "UACME - UAC bypass toolkit",
+            "DLL Hijacking - Privilege escalation",
+            "Task Scheduler - Scheduled tasks",
+            "BlueKeep - RDP exploit"
+        ],
+        "correctAnswer": [0, 1, 2],
+        "explanation": "UACME exploits UAC flaws, DLL Hijacking manipulates trusted processes, and Task Scheduler can run elevated tasks.",
+        "weight": 5
+    },
+    {
+        "question": "Which command provides detailed network configuration?",
+        "options": [
+            "ipconfig /all - Detailed network info",
+            "netsh interface show - Interface details",
+            "arp -a - ARP cache",
+            "route print - Routing table"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'ipconfig /all' shows comprehensive network details like IP, DNS, and MAC addresses.",
+        "weight": 2
+    },
+    {
+        "question": "Which tools monitor system calls in Windows?",
+        "options": [
+            "Process Monitor - Sysinternals tool",
+            "Sysmon - System Monitor",
+            "Task Manager - Basic monitoring",
+            "Wireshark - Network analysis"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Process Monitor tracks real-time system calls, and Sysmon logs detailed system activity.",
+        "weight": 4
+    },
+    {
+        "question": "Which commands compress files in Windows?",
+        "options": [
+            "compact - Compresses files",
+            "cipher - Encrypts files",
+            "fsutil - File system utility",
+            "dir - Directory listing"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 'compact' command compresses files and directories on NTFS partitions.",
+        "weight": 2
+    },
+    {
+        "question": "Which tools log detailed security events?",
+        "options": [
+            "Sysmon - System Monitor",
+            "Event Viewer - Security Log",
+            "Windows Defender - Antivirus logs",
+            "Task Scheduler - Task logs"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "Sysmon logs detailed events like process creation, and Event Viewer’s Security Log tracks login attempts.",
+        "weight": 4
+    },
+    {
+        "question": "Which commands display the routing table?",
+        "options": [
+            "route print - Routing table",
+            "netstat -r - Routing info",
+            "ipconfig - Network config",
+            "tracert - Route tracing"
+        ],
+        "correctAnswer": [0, 1],
+        "explanation": "'route print' and 'netstat -r' both display the IP routing table in Windows.",
+        "weight": 2
+    }
+]
